@@ -1,0 +1,10 @@
+name = "past_future_algebra"
+version = "1.0.0"
+defaultTargets = ["PastFutureAlgebra"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "PastFutureAlgebra"

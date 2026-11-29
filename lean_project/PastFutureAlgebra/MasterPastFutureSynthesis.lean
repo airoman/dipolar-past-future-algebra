@@ -1,0 +1,44 @@
+import PastFutureAlgebra.PastFuturePairExclusionAlgebra
+import PastFutureAlgebra.PastFutureCompleteAlgebra
+import PastFutureAlgebra.TuranJensenHankelBridge
+import PastFutureAlgebra.HigherOrderPastFutureInvariants
+import PastFutureAlgebra.OfflineHankelViolationLaw
+import PastFutureAlgebra.GeneralParityHankelExclusion
+import PastFutureAlgebra.NorthPolePreconditionerTheorems
+import PastFutureAlgebra.NorthPoleGershgorinMargin
+import PastFutureAlgebra.NorthPoleTriangularCholeskyBand
+import PastFutureAlgebra.HankelMaskingVsAmplification
+
+/-!
+# Module 11: Past–Future & Hankel Equatorial Rigidity Synthesis
+
+Bundles past–future light-cone conservation, the Clifford–Cayley energy identity,
+and hybrid 3×3 Hankel equatorial rigidity into a single synthesis theorem.
+-/
+
+namespace PastFutureAlgebra
+
+/-- Synthesis Theorem: bundles Past–Future light-cone conservation,
+Cayley–Poincaré–Clifford energy identity, and unmaskable 3×3 Hankel equatorial rigidity. -/
+theorem past_future_hankel_synthesis
+    (t₁ t₀ δ t : ℝ) (ht₀ : t₀ ≠ 0) :
+    (Real.exp (-(δ * t)) * Real.exp (δ * t) = 1) ∧
+    (Real.cosh (δ * t) ^ 2 + Real.sinh (δ * t) ^ 2 =
+      (1 + Real.tanh (δ * t) ^ 2) / (1 - Real.tanh (δ * t) ^ 2)) ∧
+    ((0 ≤ (3 : ℝ) * ((t₁ ^ 4 + 2 * (t₀ ^ 4 - 6 * t₀ ^ 2 * δ ^ 2 + δ ^ 4)) *
+        (t₁ ^ 8 + 2 * (t₀ ^ 8 - 28 * t₀ ^ 6 * δ ^ 2 + 70 * t₀ ^ 4 * δ ^ 4 - 28 * t₀ ^ 2 * δ ^ 6 + δ ^ 8)) -
+        (t₁ ^ 6 + 2 * (t₀ ^ 6 - 15 * t₀ ^ 4 * δ ^ 2 + 15 * t₀ ^ 2 * δ ^ 4 - δ ^ 6)) ^ 2) -
+      (t₁ ^ 2 + 2 * (t₀ ^ 2 - δ ^ 2)) * ((t₁ ^ 2 + 2 * (t₀ ^ 2 - δ ^ 2)) *
+        (t₁ ^ 8 + 2 * (t₀ ^ 8 - 28 * t₀ ^ 6 * δ ^ 2 + 70 * t₀ ^ 4 * δ ^ 4 - 28 * t₀ ^ 2 * δ ^ 6 + δ ^ 8)) -
+        (t₁ ^ 4 + 2 * (t₀ ^ 4 - 6 * t₀ ^ 2 * δ ^ 2 + δ ^ 4)) *
+        (t₁ ^ 6 + 2 * (t₀ ^ 6 - 15 * t₀ ^ 4 * δ ^ 2 + 15 * t₀ ^ 2 * δ ^ 4 - δ ^ 6))) +
+      (t₁ ^ 4 + 2 * (t₀ ^ 4 - 6 * t₀ ^ 2 * δ ^ 2 + δ ^ 4)) * ((t₁ ^ 2 + 2 * (t₀ ^ 2 - δ ^ 2)) *
+        (t₁ ^ 6 + 2 * (t₀ ^ 6 - 15 * t₀ ^ 4 * δ ^ 2 + 15 * t₀ ^ 2 * δ ^ 4 - δ ^ 6)) -
+        (t₁ ^ 4 + 2 * (t₀ ^ 4 - 6 * t₀ ^ 2 * δ ^ 2 + δ ^ 4)) ^ 2)) ↔ δ = 0) :=
+  ⟨past_future_lightcone_conservation δ t,
+   clifford_cayley_energy_identity (δ * t),
+   hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial ht₀⟩
+
+#print axioms past_future_hankel_synthesis
+
+end PastFutureAlgebra

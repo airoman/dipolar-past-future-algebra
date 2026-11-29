@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Dipolar Past–Future Algebra: Hyperbolic Light-Cone Conservation, Masking–Amplification Hankel Exclusion, and Turán–Jensen Invariants — Machine-Verified in Lean 4"
+type: software
+authors:
+  - family-names: "Ramírez Tamayo"
+    given-names: "Mariano Martín"
+    orcid: "https://orcid.org/0009-0005-6194-1845"
+    affiliation: "Universidad Autónoma Metropolitana (UAM Azcapotzalco), Mexico"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: "Apache-2.0"
+repository-code: "https://github.com/airoman/dipolar-past-future-algebra"
+references:
+  - type: software
+    title: "Riemann Dipolar Geometry: Stereographic North-Pole Compactification on S³ and Clifford Torus Phase Dynamics"
+    authors:
+      - family-names: "Ramírez Tamayo"
+        given-names: "Mariano Martín"
+        orcid: "https://orcid.org/0009-0005-6194-1845"
+    doi: "10.5281/zenodo.24556170"
+    year: 2026
