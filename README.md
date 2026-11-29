@@ -1,7 +1,7 @@
 # Dipolar Past–Future Algebra
 ### *Hyperbolic Light-Cone Conservation, Masking–Amplification Hankel Exclusion, and Turán–Jensen Invariants — Machine-Verified in Lean 4*
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24556169.svg)](https://doi.org/10.5281/zenodo.24556169)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24639811.svg)](https://doi.org/10.5281/zenodo.24639811)
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%2B%20Mathlib4-blue.svg)](lean_project/)
 [![Modules Verified](https://img.shields.io/badge/Modules-11%20Verified%20(0%20sorry)-brightgreen.svg)](lean_project/PastFutureAlgebra.lean)
 [![Axioms](https://img.shields.io/badge/Axioms-propext%20%7C%20Classical.choice%20%7C%20Quot.sound-informational.svg)](lean_project/PastFutureAlgebra.lean)

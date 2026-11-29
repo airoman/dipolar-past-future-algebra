@@ -3,7 +3,7 @@
 **Autor:** Mariano Martín Ramírez Tamayo  
 **Afiliación:** Investigador Independiente (estudios de Ingeniería en Computación, Universidad Autónoma Metropolitana (UAM) Azcapotzalco, México)  
 **ORCID:** [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · **Fecha:** 28 de noviembre de 2026 · **MSC 2020:** 11M26, 44A60, 15B05, 68V20  
-**Verificación Formal:** Lean 4 v4.36.0 + Mathlib4 (`11` módulos incondicionales, `4,020` jobs de Lake, `0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`) · **Serie:** Geometría Dipolar · **DOI:** [`10.5281/zenodo.24556169`](https://doi.org/10.5281/zenodo.24556169)
+**Verificación Formal:** Lean 4 v4.36.0 + Mathlib4 (`11` módulos incondicionales, `4,020` jobs de Lake, `0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`) · **Serie:** Geometría Dipolar · **DOI:** [`10.5281/zenodo.24639811`](https://doi.org/10.5281/zenodo.24639811)
 
 ---
 
