@@ -33,7 +33,7 @@ For any 3 real spectral modes $(w_i \ge 0, t_i \in \mathbb{R})$, Cauchy--Binet y
 For $p = 2$ off-line pairs, $(-16 t_1^2 \delta_1^2)(-16 t_2^2 \delta_2^2) = (16 t_1 \delta_1 t_2 \delta_2)^2 \ge 0$, demonstrating formally why the full Sylvester--Hamburger hierarchy ($\det H_k \ge 0$ for all $k \ge 1$) is structurally required.
 
 \section{Formal and Numerical Verification}
-All 10 Lean 4 modules in \texttt{PastFutureAlgebra/} compile cleanly (\texttt{0 sorry}, strictly \texttt{[propext, Classical.choice, Quot.sound]}), and \texttt{scripts/verify\_xi\_turan\_hankel\_moments.py} evaluates the exact P\'olya--Jensen kernel $\Phi(u)$ to verify strict Tur\'an, Newton--Tur\'an, $H_2$, $H_3$, and cubic Jensen $\Delta_3$ positivity on real Riemann $\xi$ moments.
+All 11 Lean 4 modules in \texttt{PastFutureAlgebra/} (part of the unified \texttt{dipolar-geometry} archive, \url{https://github.com/airoman/dipolar-geometry}, motivated by branchless hyperbolic/rotor computation without GPU control-flow divergence) compile cleanly (\texttt{0 sorry}, strictly \texttt{[propext, Classical.choice, Quot.sound]}). In plain language, Lean~4 certifies deductively over $\mathbb{R}$ every finite-order light-cone conservation law, Cayley--Poincar\'e energy identity, $2\times 2$ masking vs.\ $3\times 3$ Hankel amplification theorem, parity sign identity, and Cholesky/Gershgorin preconditioner theorem; proving global infinite-order Hankel positivity $\det H_k(\xi) > 0$ as $k \to \infty$ for the Riemann $\xi$ function remains an open analytic problem outside formal scope, while \texttt{scripts/verify\_xi\_turan\_hankel\_moments.py} evaluates the exact P\'olya--Jensen kernel $\Phi(u)$ numerically on real $\xi$ moments.
 
 \begin{thebibliography}{9}
 \bibitem{ramirez2026riemann}

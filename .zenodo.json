@@ -1,0 +1,49 @@
+{
+  "title": "Dipolar Past-Future Algebra: Hyperbolic Light-Cone Conservation, Masking-Amplification Hankel Exclusion, and Turan-Jensen Invariants — Machine-Verified in Lean 4",
+  "upload_type": "publication",
+  "description": "An 11-module unconditional Lean 4 + Mathlib4 formalization (0 sorry) certifying hyperbolic light-cone, Cayley-Poincare, and Clifford Torus unification, degree-12 real-spectrum Hankel positivity, the 2x2 Masking vs. 3x3 Amplification Theorem, parity sign laws, and North-Pole spectral preconditioning.",
+  "creators": [
+    {
+      "name": "Ramírez Tamayo, Mariano Martín",
+      "affiliation": "Independent Researcher (Computer Engineering studies, Universidad Autónoma Metropolitana (UAM) Azcapotzalco, Mexico)",
+      "orcid": "0009-0005-6194-1845"
+    }
+  ],
+  "license": "apache-2.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "Dipolar Geometry",
+    "Hyperbolic Light Cone",
+    "Hankel Matrices",
+    "Turan Inequalities",
+    "Cayley Transform",
+    "Clifford Torus",
+    "Spectral Preconditioning",
+    "Lean 4",
+    "Formal Verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/airoman/dipolar-geometry",
+      "relation": "isPartOf",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24639842",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24639898",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24556170",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "publication_type": "article"
+}

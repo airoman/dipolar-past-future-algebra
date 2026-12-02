@@ -15,9 +15,9 @@ Desarrollamos un marco algebraico y de teoría de momentos autocontenido para pa
 
 ---
 
-## 1. Introducción y Teoremas Algebraicos Principales
+## 1. Introducción: Álgebra Hiperbólica sin Ramas y Teoremas Principales
 
-Los desplazamientos simétricos $`\pm\delta`$ sobre un eje espectral definen modos conjugados $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ cuya asimetría hiperbólica $`u = \tanh(\delta t) \in (-1, 1)`$ enlaza la geometría diferencial con la teoría clásica de momentos. A lo largo de 11 módulos de Lean 4 demostramos tres pilares:
+Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) —motivado por eliminar bloqueos de ramas `if` en cómputo hiperbólico y de rotores sobre GPU/SIMD con exactitud algebraica del 100 %—, los desplazamientos simétricos $`\pm\delta`$ sobre un eje espectral definen modos conjugados $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ cuya asimetría hiperbólica $`u = \tanh(\delta t) \in (-1, 1)`$ enlaza la geometría diferencial con la teoría clásica de momentos. A lo largo de 11 módulos de Lean 4 demostramos tres pilares:
 
 1. **Unificación Cono de Luz $`\leftrightarrow`$ Disco de Cayley–Poincaré $`\leftrightarrow`$ Toro de Clifford (`Módulos 1–3, 10`):**
    <br>$`\displaystyle E_{\text{Clifford}}(\delta, t) = \cosh^2(\delta t) + \sinh^2(\delta t) = \frac{F^2 + P^2}{2} = \frac{1 + u^2}{1 - u^2}, \qquad \tanh(a+b) = \frac{\tanh a + \tanh b}{1 + \tanh a \tanh b},`$

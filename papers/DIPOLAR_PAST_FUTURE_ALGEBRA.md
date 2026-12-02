@@ -15,9 +15,9 @@ We develop a self-contained algebraic and moment-determinant framework for hyper
 
 ---
 
-## 1. Introduction and Principal Algebraic Theorems
+## 1. Introduction: Hyperbolic Light-Cone Algebra & Principal Theorems
 
-Symmetric shifts $`\pm\delta`$ across a spectral axis define conjugate light-cone scaling modes $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ whose hyperbolic asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ bridges differential geometry and classical moment theory. Across our 11 Lean 4 modules, we prove three core structural theorems:
+Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) program—born from eliminating singular `if`-branch stalls in GPU/SIMD hyperbolic and rotor pipelines while preserving 100% algebraic exactness—symmetric shifts $`\pm\delta`$ across a spectral axis define conjugate light-cone scaling modes $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ whose hyperbolic asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ bridges differential geometry and classical moment theory. Across our 11 Lean 4 modules, we prove three core structural theorems:
 
 1. **Cayley–Clifford–Light-Cone Energy Identity & Hyperbolic Addition (`Modules 1–3, 10`):**
    <br>$`\displaystyle E_{\text{Clifford}}(\delta, t) = \cosh^2(\delta t) + \sinh^2(\delta t) = \frac{F^2 + P^2}{2} = \frac{1 + u^2}{1 - u^2}, \qquad \tanh(a+b) = \frac{\tanh a + \tanh b}{1 + \tanh a \tanh b},`$
