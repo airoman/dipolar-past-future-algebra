@@ -9,11 +9,11 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6194--1845-a6ce39.svg)](https://orcid.org/0009-0005-6194-1845)
 
 **Date:** November 28, 2026  
-**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`11` unconditional modules, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)  
+**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`11` unconditional modules, `4,020` Lake jobs, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)  
 **Series:** Dipolar Geometry
 
 > [!NOTE]
-> **Formal Scope:** All 11 Lean 4 modules unconditionally verify the Cayley–Clifford–Light-Cone unification, relativistic Cayley boost composition, degree-12 real-spectrum Hankel positivity, the **2×2 Masking vs. 3×3 Amplification Theorem**, explicit negative-energy test witness, parity sign law $`(-1)^p`$, and North-Pole spectral preconditioning (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Proving $`\det H_k(\xi) > 0`$ for all $`k \to \infty`$ on the Riemann $`\xi`$ function remains an open global analytic problem outside the scope of these finite-order modules.
+> **Formal Scope & Classical Moment Literature:** Building on the classical Pólya (1927), Csordas–Norfolk–Varga (1986), and Griffin–Ono–Rolen–Zagier (2019) Turán–Jensen–Hamburger moment criteria, all 11 Lean 4 modules (`4,020` Lake jobs) unconditionally verify finite-order polynomial identities: the Cayley–Clifford–Light-Cone unification, relativistic Cayley boost composition, degree-12 real-spectrum Hankel positivity, the **2×2 Masking vs. 3×3 Amplification Theorem**, explicit negative-energy test witness, parity sign law $`(-1)^p`$, and North-Pole spectral preconditioning (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Proving $`\det H_k(\xi) > 0`$ for all $`k \to \infty`$ on the Riemann $`\xi`$ function remains an open global analytic problem outside the scope of these finite-order algebraic modules.
 
 ---
 
