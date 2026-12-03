@@ -39,6 +39,18 @@ theorem past_future_hankel_synthesis
    clifford_cayley_energy_identity (δ * t),
    hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial ht₀⟩
 
+/--
+info: 'PastFutureAlgebra.hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+-/
+#guard_msgs in
+#print axioms hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial
+
+/--
+info: 'PastFutureAlgebra.past_future_hankel_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+-/
+#guard_msgs in
 #print axioms past_future_hankel_synthesis
 
 end PastFutureAlgebra
