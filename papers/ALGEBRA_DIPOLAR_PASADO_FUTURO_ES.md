@@ -46,7 +46,7 @@ Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geom
 | 7–9 | Precondicionamiento del Polo Norte: Jacobi 2×2, Gershgorin 3×3 y Cholesky triangular exacto | 7–9 |
 | 10 | **Teorema de Enmascaramiento 2×2 vs. Amplificación 3×3** ($`H_2 > 0 \land \det H_3 < 0`$) y ley de adición hiperbólica de Cayley | 10 |
 | 11 | Teorema de síntesis (`past_future_hankel_synthesis`) y auditoría `#print axioms` | 11 |
-| 12 | **Inenmascarabilidad para Espectro Real Arbitrario (`∀ N : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ y testigo $`\langle Q, Q\rangle_\mu < 0`$ | 12 |
+| 12 | **Exclusión Completa `(N, M)` Multi-Par (`∀ N M : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z_0)^2\vert\alpha_0\vert^2\vert R_{N,M}(z_0)\vert^4 < 0`$ y testigo $`\langle Q, Q\rangle_\mu < 0`$ | 12 |
 
 ---
 

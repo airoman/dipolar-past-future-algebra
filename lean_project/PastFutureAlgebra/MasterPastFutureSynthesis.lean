@@ -102,4 +102,12 @@ info: 'PastFutureAlgebra.arbitrary_N_real_modes_hankel_unmaskable_exclusion' dep
 #guard_msgs in
 #print axioms arbitrary_N_real_modes_hankel_unmaskable_exclusion
 
+/--
+info: 'PastFutureAlgebra.arbitrary_N_real_M_offline_hankel_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+-/
+#guard_msgs in
+#print axioms arbitrary_N_real_M_offline_hankel_exclusion
+
 end PastFutureAlgebra

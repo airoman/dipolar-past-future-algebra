@@ -73,7 +73,7 @@ locking every equatorial state via $`P + F = 2 \iff u = 0 \iff \delta = 0`$ ($`t
 | **7–9** | North-Pole spectral preconditioning: Jacobi 2×2, Gershgorin 3×3, exact lower-triangular Cholesky band |
 | **10** | **2×2 Masking vs. 3×3 Amplification Theorem** ($`H_2 > 0 \land \det H_3 < 0`$) & Cayley hyperbolic addition law |
 | **11** | Synthesis theorem (`past_future_hankel_synthesis`) + `#print axioms` audit |
-| **12** | **Arbitrary-`N` Real-Spectrum Hankel Unmaskability (`∀ N : ℕ`)**: nodal annihilator $`P_N(X)=\prod_{r=1}^N(X-\lambda_r)`$, exact $`2\times 2`$ Gram determinant $`-4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$, & explicit degree-$`\le N+1`$ negative-energy polynomial witness $`\langle Q, Q\rangle_\mu < 0`$ |
+| **12** | **Complete `(N, M)` Multi-Pair & Arbitrary-`N` Hankel Exclusion (`∀ N M : ℕ`)**: annihilator $`R_{N,M}(X)=P_N(X)\prod_{j=1}^M((X-\mathrm{Re}\,\zeta_j)^2+(\mathrm{Im}\,\zeta_j)^2)`$ defeats multi-pair $`(-1)^p`$ parity cancellation with exact $`2\times 2`$ Gram determinant $`-4(\mathrm{Im}\,z_0)^2\vert\alpha_0\vert^2\vert R_{N,M}(z_0)\vert^4 < 0`$ & explicit witness $`\langle Q, Q\rangle_\mu < 0`$ |
 
 - **Lean 4 Modules (`lean_project/PastFutureAlgebra/`):** `PastFuturePairExclusionAlgebra`, `PastFutureCompleteAlgebra`, `TuranJensenHankelBridge`, `HigherOrderPastFutureInvariants`, `OfflineHankelViolationLaw`, `GeneralParityHankelExclusion`, `NorthPolePreconditionerTheorems`, `NorthPoleGershgorinMargin`, `NorthPoleTriangularCholeskyBand`, `HankelMaskingVsAmplification`, `MasterPastFutureSynthesis`, `ArbitraryRealSpectrumHankelExclusion`.
 

@@ -58,6 +58,7 @@ jobs:
           #print axioms PastFutureAlgebra.hankel_2x2_masked_while_3x3_violated
           #print axioms PastFutureAlgebra.cayley_tanh_addition_law
           #print axioms PastFutureAlgebra.arbitrary_N_real_modes_hankel_unmaskable_exclusion
+          #print axioms PastFutureAlgebra.arbitrary_N_real_M_offline_hankel_exclusion
           """
           open("/tmp/ci_axiom_audit.lean", "w").write(audit_src)
           out = subprocess.check_output(

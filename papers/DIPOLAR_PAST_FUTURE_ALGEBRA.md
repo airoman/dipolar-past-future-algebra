@@ -48,7 +48,7 @@ Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geome
 | 9 | <code>North<wbr>Pole<wbr>Triangular<wbr>Cholesky<wbr>Band<wbr>.lean</code> | 3×3 exact lower-triangular Cholesky diagonalization (zero off-diagonal coupling) |
 | 10 | <code>Hankel<wbr>Masking<wbr>Vs<wbr>Amplification<wbr>.lean</code> | **2×2 Masking vs. 3×3 Amplification Theorem** ($`H_2 > 0 \land \det H_3 < 0`$) & Cayley hyperbolic addition law |
 | 11 | <code>Master<wbr>Past<wbr>Future<wbr>Synthesis<wbr>.lean</code> | Synthesis theorem (`past_future_hankel_synthesis`) + `#print axioms` audit |
-| 12 | <code>Arbitrary<wbr>Real<wbr>Spectrum<wbr>Hankel<wbr>Exclusion<wbr>.lean</code> | **Arbitrary-`N` Unmaskability (`∀ N : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ & explicit witness $`\langle Q, Q\rangle_\mu < 0`$ |
+| 12 | <code>Arbitrary<wbr>Real<wbr>Spectrum<wbr>Hankel<wbr>Exclusion<wbr>.lean</code> | **Complete `(N, M)` Multi-Pair Exclusion (`∀ N M : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z_0)^2\vert\alpha_0\vert^2\vert R_{N,M}(z_0)\vert^4 < 0`$ & witness $`\langle Q, Q\rangle_\mu < 0`$ |
 
 ---
 
