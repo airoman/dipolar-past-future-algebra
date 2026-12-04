@@ -3,7 +3,6 @@
   <text x="450" y="34" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Dipolar Past–Future Algebra: Clifford–Cayley Energy vs. Unmaskable Hankel Violation</text>
   <text x="450" y="56" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Equatorial Lock at δ = 0: E = 1 (minimum) and H₂ = 0 (critical boundary); any δ ≠ 0 forces E &gt; 1 and H₂ = -16 t₀² δ² &lt; 0</text>
 
-  <!-- Left Panel -->
   <rect x="50" y="80" width="360" height="270" fill="#161b22" stroke="#30363d" rx="6"/>
   <line x1="230" y1="90" x2="230" y2="340" stroke="#3fb950" stroke-dasharray="4,4" stroke-width="1.5"/>
   <polyline fill="none" stroke="#58a6ff" stroke-width="3" points="60.0,200.4 63.4,206.6 66.8,212.5 70.2,218.2 73.6,223.7 77.0,229.1 80.4,234.2 83.8,239.2 87.2,243.9 90.6,248.6 94.0,253.0 97.4,257.3 100.8,261.4 104.2,265.4 107.6,269.2 111.0,272.9 114.4,276.4 117.8,279.8 121.2,283.0 124.6,286.2 128.0,289.2 131.4,292.0 134.8,294.8 138.2,297.4 141.6,299.9 145.0,302.3 148.4,304.6 151.8,306.7 155.2,308.8 158.6,310.7 162.0,312.6 165.4,314.3 168.8,316.0 172.2,317.5 175.6,319.0 179.0,320.4 182.4,321.6 185.8,322.8 189.2,323.9 192.6,324.9 196.0,325.8 199.4,326.6 202.8,327.3 206.2,327.9 209.6,328.5 213.0,328.9 216.4,329.3 219.8,329.6 223.2,329.8 226.6,330.0 230.0,330.0 233.4,330.0 236.8,329.8 240.2,329.6 243.6,329.3 247.0,328.9 250.4,328.5 253.8,327.9 257.2,327.3 260.6,326.6 264.0,325.8 267.4,324.9 270.8,323.9 274.2,322.8 277.6,321.6 281.0,320.4 284.4,319.0 287.8,317.5 291.2,316.0 294.6,314.3 298.0,312.6 301.4,310.7 304.8,308.8 308.2,306.7 311.6,304.6 315.0,302.3 318.4,299.9 321.8,297.4 325.2,294.8 328.6,292.0 332.0,289.2 335.4,286.2 338.8,283.0 342.2,279.8 345.6,276.4 349.0,272.9 352.4,269.2 355.8,265.4 359.2,261.4 362.6,257.3 366.0,253.0 369.4,248.6 372.8,243.9 376.2,239.2 379.6,234.2 383.0,229.1 386.4,223.7 389.8,218.2 393.2,212.5 396.6,206.6 400.0,200.4"/>
@@ -11,7 +10,6 @@
   <text x="230" y="102" fill="#58a6ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Clifford–Cayley Energy E = (1+u²)/(1-u²)</text>
   <text x="230" y="372" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Off-line shift δ (Equatorial minimum E = 1 at δ = 0)</text>
 
-  <!-- Right Panel -->
   <rect x="490" y="80" width="360" height="270" fill="#161b22" stroke="#30363d" rx="6"/>
   <line x1="500" y1="110" x2="840" y2="110" stroke="#3fb950" stroke-dasharray="4,4" stroke-width="1.5"/>
   <line x1="670" y1="90" x2="670" y2="340" stroke="#3fb950" stroke-dasharray="4,4" stroke-width="1.5"/>
@@ -20,5 +18,5 @@
   <text x="670" y="102" fill="#f85149" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">Hankel Determinant H₂(δ) = -16 t₀² δ² ≤ 0</text>
   <text x="670" y="372" fill="#c9d1d9" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="middle">Off-line shift δ (Strict violation H₂ &lt; 0 for all δ ≠ 0)</text>
 
-  <text x="450" y="402" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Machine-Verified in Lean 4 (0 sorry) — Companion to riemann-dipolar-geometry (DOI: 10.5281/zenodo.24556170)</text>
+  <text x="450" y="402" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" text-anchor="middle">Machine-Verified in Lean 4 (12 Modules, 6,400 Lake jobs, 0 sorry) — dipolar-past-future-algebra</text>
 </svg>

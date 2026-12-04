@@ -182,4 +182,5 @@ def generate_anim2_masking_vs_amplification():
 
 if __name__ == "__main__":
     generate_fig2_svg()
-    generate_anim2_masking_vs_amplification()
+    from generate_visuals import render_animation, draw_anim_02
+    render_animation("02_unmaskable_3x3_hankel_vs_real_mode", draw_anim_02, n_frames=96)
