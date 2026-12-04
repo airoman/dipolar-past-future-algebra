@@ -39,6 +39,22 @@ theorem past_future_hankel_synthesis
    clifford_cayley_energy_identity (δ * t),
    hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial ht₀⟩
 
+/-- info: 'PastFutureAlgebra.past_future_euclidean_energy_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms past_future_euclidean_energy_rigidity
+
+/-- info: 'PastFutureAlgebra.clifford_cayley_energy_identity' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms clifford_cayley_energy_identity
+
+/-- info: 'PastFutureAlgebra.hankel_three_mode_cauchy_binet_identity' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms hankel_three_mode_cauchy_binet_identity
+
+/-- info: 'PastFutureAlgebra.hankel_3x3_vandermonde_sq_identity' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms hankel_3x3_vandermonde_sq_identity
+
 /--
 info: 'PastFutureAlgebra.hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial' depends on axioms: [propext,
  Classical.choice,
@@ -46,6 +62,30 @@ info: 'PastFutureAlgebra.hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equ
 -/
 #guard_msgs in
 #print axioms hybrid_real_plus_offline_pair_hankel_3x3_nonneg_iff_equatorial
+
+/--
+info: 'PastFutureAlgebra.offline_pair_explicit_negative_energy_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+-/
+#guard_msgs in
+#print axioms offline_pair_explicit_negative_energy_witness
+
+/-- info: 'PastFutureAlgebra.north_pole_congruence_preserves_psd' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms north_pole_congruence_preserves_psd
+
+/-- info: 'PastFutureAlgebra.north_pole_3x3_gershgorin_margin' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms north_pole_3x3_gershgorin_margin
+
+/-- info: 'PastFutureAlgebra.north_pole_3x3_triangular_cholesky_exact' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms north_pole_3x3_triangular_cholesky_exact
+
+/-- info: 'PastFutureAlgebra.hankel_2x2_masked_while_3x3_violated' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms hankel_2x2_masked_while_3x3_violated
 
 /--
 info: 'PastFutureAlgebra.past_future_hankel_synthesis' depends on axioms: [propext, Classical.choice, Quot.sound]
