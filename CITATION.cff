@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0005-6194-1845"
     affiliation: "Universidad Autónoma Metropolitana (UAM Azcapotzalco), Mexico"
 version: "1.1.0"
-date-released: "2026-12-04"
+date-released: 2026-12-04
 license: "Apache-2.0"
 repository-code: "https://github.com/airoman/dipolar-past-future-algebra"
 abstract: >-
@@ -23,6 +23,6 @@ references:
       - family-names: "Ramírez Tamayo"
         given-names: "Mariano Martín"
         orcid: "https://orcid.org/0009-0005-6194-1845"
-    doi: "10.5281/zenodo.24556170"
+    doi: "10.5281/zenodo.24556169"
     year: 2026
 doi: "10.5281/zenodo.24639810"
