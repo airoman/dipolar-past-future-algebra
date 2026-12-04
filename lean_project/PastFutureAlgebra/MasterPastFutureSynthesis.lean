@@ -8,6 +8,7 @@ import PastFutureAlgebra.NorthPolePreconditionerTheorems
 import PastFutureAlgebra.NorthPoleGershgorinMargin
 import PastFutureAlgebra.NorthPoleTriangularCholeskyBand
 import PastFutureAlgebra.HankelMaskingVsAmplification
+import PastFutureAlgebra.ArbitraryRealSpectrumHankelExclusion
 
 /-!
 # Module 11: Past–Future & Hankel Equatorial Rigidity Synthesis
@@ -92,5 +93,13 @@ info: 'PastFutureAlgebra.past_future_hankel_synthesis' depends on axioms: [prope
 -/
 #guard_msgs in
 #print axioms past_future_hankel_synthesis
+
+/--
+info: 'PastFutureAlgebra.arbitrary_N_real_modes_hankel_unmaskable_exclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+-/
+#guard_msgs in
+#print axioms arbitrary_N_real_modes_hankel_unmaskable_exclusion
 
 end PastFutureAlgebra

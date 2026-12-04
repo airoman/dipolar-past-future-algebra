@@ -3,13 +3,13 @@
 **Author:** Mariano Martín Ramírez Tamayo  
 **Affiliation:** Independent Researcher (Computer Engineering studies, Universidad Autónoma Metropolitana (UAM) Azcapotzalco, Mexico)  
 **ORCID:** [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · **Date:** November 28, 2026 · **MSC 2020:** 11M26, 44A60, 15B05, 68V20  
-**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`11` unconditional modules, `4,020` Lake jobs, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`) · **Series:** Dipolar Geometry · **DOI:** [`10.5281/zenodo.24639811`](https://doi.org/10.5281/zenodo.24639811)
+**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`12` unconditional modules, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`) · **Series:** Dipolar Geometry · **DOI:** [`10.5281/zenodo.24639811`](https://doi.org/10.5281/zenodo.24639811)
 
 ---
 
 ## Abstract
 
-We develop a self-contained algebraic and moment-determinant framework for hyperbolic light-cone dipolar pairs $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ and their finite-order Hankel–Turán–Jensen hierarchies, unconditionally machine-verified across **11 Lean 4 + Mathlib4 modules (`4,020` Lake jobs, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)**. Building upon the geometric compactification of [`riemann-dipolar-geometry`](https://doi.org/10.5281/zenodo.24556170), we unify hyperbolic light-cone conservation ($`P \cdot F = 1`$), Cayley–Poincaré relativistic addition, and Clifford Torus equatorial rigidity; prove exact degree-12 real-spectrum Cauchy–Binet Hankel positivity ($`\det H_3 \ge 0`$) versus the **2×2 Masking vs. 3×3 Amplification Theorem** demonstrating that any spectral gap masking an off-line pair in $`H_2 > 0`$ quadratically amplifies its negative violation in $`\det H_3 < 0`$; construct an explicit negative-energy test witness ($`v^T H_2 v = -8t_0^2\delta^2 < 0`$) and the $`(-1)^p`$ parity sign law; certify three North-Pole spectral preconditioning layers; and corroborate all finite-order invariants empirically on real Riemann $`\xi(s)`$ moments computed from the Pólya–Jensen kernel $`\Phi(u)`$.
+We develop a self-contained algebraic and moment-determinant framework for hyperbolic light-cone dipolar pairs $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ and their Hankel–Turán–Jensen hierarchies, unconditionally machine-verified across **12 Lean 4 + Mathlib4 modules (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)**. Building upon the geometric compactification of [`riemann-dipolar-geometry`](https://doi.org/10.5281/zenodo.24556170), we unify hyperbolic light-cone conservation ($`P \cdot F = 1`$), Cayley–Poincaré relativistic addition, and Clifford Torus equatorial rigidity; prove exact degree-12 real-spectrum Cauchy–Binet Hankel positivity ($`\det H_3 \ge 0`$) versus the **2×2 Masking vs. 3×3 Amplification Theorem**; prove **Module 12's Arbitrary-`N` Real-Spectrum Hankel Unmaskability Theorem** (`arbitrary_N_real_modes_hankel_unmaskable_exclusion`), showing that for **any** number $`N \in \mathbb{N}`$ of real spectral atoms $`(w_r, \lambda_r)`$ and any off-line conjugate pair $`(z, \bar{z})`$ ($`\mathrm{Im}\,z \ne 0`$), the nodal annihilator $`P_N(X) = \prod_{r=1}^N (X - \lambda_r)`$ yields an exact negative $`2\times 2`$ Hankel Gram determinant $`G_{00}G_{11} - G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ and an explicit degree-$`\le N+1`$ negative-energy polynomial witness $`\langle Q, Q\rangle_\mu < 0`$; construct the $`(-1)^p`$ parity sign law and three North-Pole spectral preconditioning layers; and corroborate these invariants empirically on real Riemann $`\xi(s)`$ moments.
 
 **Keywords:** Hyperbolic light-cone algebra; Cayley–Clifford unification; Hankel determinants; Turán–Jensen inequalities; Hamburger moment problem; spectral preconditioning; Lean 4 formal verification.
 
@@ -17,7 +17,7 @@ We develop a self-contained algebraic and moment-determinant framework for hyper
 
 ## 1. Introduction: Hyperbolic Light-Cone Algebra & Principal Theorems
 
-Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) program—born from eliminating singular `if`-branch stalls in GPU/SIMD hyperbolic and rotor pipelines while preserving 100% algebraic exactness—symmetric shifts $`\pm\delta`$ across a spectral axis define conjugate light-cone scaling modes $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ whose hyperbolic asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ bridges differential geometry and classical moment theory. Across our 11 Lean 4 modules, we prove three core structural theorems:
+Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) program—born from eliminating singular `if`-branch stalls in GPU/SIMD hyperbolic and rotor pipelines while preserving 100% algebraic exactness—symmetric shifts $`\pm\delta`$ across a spectral axis define conjugate light-cone scaling modes $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ whose hyperbolic asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ bridges differential geometry and classical moment theory. Across our 12 Lean 4 modules, we prove four core structural theorems (including arbitrary-$`N`$ real-spectrum Hankel unmaskability in Module 12):
 
 1. **Cayley–Clifford–Light-Cone Energy Identity & Hyperbolic Addition (`Modules 1–3, 10`):**
    <br>$`\displaystyle E_{\text{Clifford}}(\delta, t) = \cosh^2(\delta t) + \sinh^2(\delta t) = \frac{F^2 + P^2}{2} = \frac{1 + u^2}{1 - u^2}, \qquad \tanh(a+b) = \frac{\tanh a + \tanh b}{1 + \tanh a \tanh b},`$
@@ -33,7 +33,7 @@ Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geome
 
 ---
 
-## 2. Module Architecture (11 Lean 4 Modules, `0 sorry`)
+## 2. Module Architecture (12 Lean 4 Modules, `0 sorry`)
 
 | # | Module (`lean_project/PastFutureAlgebra/`) | Core Formalized Result |
 | :-: | :--- | :--- |
@@ -48,6 +48,7 @@ Within our unified [`dipolar-geometry`](https://github.com/airoman/dipolar-geome
 | 9 | <code>North<wbr>Pole<wbr>Triangular<wbr>Cholesky<wbr>Band<wbr>.lean</code> | 3×3 exact lower-triangular Cholesky diagonalization (zero off-diagonal coupling) |
 | 10 | <code>Hankel<wbr>Masking<wbr>Vs<wbr>Amplification<wbr>.lean</code> | **2×2 Masking vs. 3×3 Amplification Theorem** ($`H_2 > 0 \land \det H_3 < 0`$) & Cayley hyperbolic addition law |
 | 11 | <code>Master<wbr>Past<wbr>Future<wbr>Synthesis<wbr>.lean</code> | Synthesis theorem (`past_future_hankel_synthesis`) + `#print axioms` audit |
+| 12 | <code>Arbitrary<wbr>Real<wbr>Spectrum<wbr>Hankel<wbr>Exclusion<wbr>.lean</code> | **Arbitrary-`N` Unmaskability (`∀ N : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ & explicit witness $`\langle Q, Q\rangle_\mu < 0`$ |
 
 ---
 
@@ -61,9 +62,9 @@ Running `python3 scripts/verify_xi_turan_hankel_moments.py` evaluates the exact 
 
 ## 4. Connection to the Unified Dipolar Series & Formal Scope
 
-The hyperbolic Cayley–Poincaré asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ is the exact real-axis hyperbolic counterpart of the complex **Cayley–Möbius scattering map** $`S_\varepsilon(x) = \frac{x - i\varepsilon}{x + i\varepsilon}`$ ($`\vert S_\varepsilon(x)\vert^2 = 1`$) and **Herglotz–Nevanlinna / Sokhotski–Plemelj resolvent positivity** ($`\mathrm{Im}((x - i\varepsilon)^{-1}) = \frac{\varepsilon}{x^2+\varepsilon^2} > 0`$) verified in [`dipolar-singularity-resolution`](https://github.com/airoman/dipolar-singularity-resolution) (`16` modules), while our `2×2` Masking vs. `3×3` Amplification Hankel Theorem directly extends the Pólya–Jensen moment integral $`\xi(s) = 2\int_0^\infty \Phi(u)\cosh((s-1/2)u)\,du`$ (Jensen 1913, Pólya 1927, Csordas–Norfolk–Varga 1986) formalized in `Module #6` (`PastFutureXiKernel.lean`) of [`riemann-dipolar-geometry`](https://github.com/airoman/riemann-dipolar-geometry) (`42` modules, DOI `10.5281/zenodo.24556170`), alongside [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) (`9` modules) and [`double-slit-phase-geometry`](https://github.com/airoman/double-slit-phase-geometry) (`9` modules).
+The hyperbolic Cayley–Poincaré asymmetry $`u = \tanh(\delta t) \in (-1, 1)`$ is the exact real-axis hyperbolic counterpart of the complex **Cayley–Möbius scattering map** $`S_\varepsilon(x) = \frac{x - i\varepsilon}{x + i\varepsilon}`$ ($`\vert S_\varepsilon(x)\vert^2 = 1`$) and **Herglotz–Nevanlinna / Sokhotski–Plemelj resolvent positivity** ($`\mathrm{Im}((x - i\varepsilon)^{-1}) = \frac{\varepsilon}{x^2+\varepsilon^2} > 0`$) verified in [`dipolar-singularity-resolution`](https://github.com/airoman/dipolar-singularity-resolution) (`16` modules), while our `2×2` Masking vs. `3×3` Amplification Hankel Theorem directly extends the Pólya–Jensen moment integral $`\xi(s) = 2\int_0^\infty \Phi(u)\cosh((s-1/2)u)\,du`$ (Jensen 1913, Pólya 1927, Csordas–Norfolk–Varga 1986) formalized in `Module #6` (`PastFutureXiKernel.lean`) of [`riemann-dipolar-geometry`](https://github.com/airoman/riemann-dipolar-geometry) (`42` modules, DOI `10.5281/zenodo.24556170`), alongside [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) (`10` modules) and [`double-slit-phase-geometry`](https://github.com/airoman/double-slit-phase-geometry) (`9` modules).
 
-> **Formal Scope:** All 11 Lean 4 modules unconditionally verify exact algebraic, spectral, and finite-order Hankel/Turán moment-determinant theorems (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Establishing $`\det H_k(\xi) > 0`$ for all $`k \to \infty`$ on the Riemann $`\xi`$ function remains an open global analytic problem outside the scope of these finite-order modules.
+> **Formal Scope:** All 12 Lean 4 modules unconditionally verify exact algebraic, spectral, and arbitrary-`N` / finite-order Hankel/Turán moment-determinant theorems (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Establishing $`\det H_k(\xi) > 0`$ for all $`k \to \infty`$ on the Riemann $`\xi`$ function remains an open global analytic problem outside the scope of these algebraic modules.
 
 ---
 

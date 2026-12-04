@@ -9,3 +9,4 @@ import PastFutureAlgebra.NorthPoleGershgorinMargin
 import PastFutureAlgebra.NorthPoleTriangularCholeskyBand
 import PastFutureAlgebra.MasterPastFutureSynthesis
 import PastFutureAlgebra.HankelMaskingVsAmplification
+import PastFutureAlgebra.ArbitraryRealSpectrumHankelExclusion

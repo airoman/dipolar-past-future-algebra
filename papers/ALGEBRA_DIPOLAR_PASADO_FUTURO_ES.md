@@ -3,13 +3,13 @@
 **Autor:** Mariano Martín Ramírez Tamayo  
 **Afiliación:** Investigador Independiente (estudios de Ingeniería en Computación, Universidad Autónoma Metropolitana (UAM) Azcapotzalco, México)  
 **ORCID:** [0009-0005-6194-1845](https://orcid.org/0009-0005-6194-1845) · **Fecha:** 28 de noviembre de 2026 · **MSC 2020:** 11M26, 44A60, 15B05, 68V20  
-**Verificación Formal:** Lean 4 v4.36.0 + Mathlib4 (`11` módulos incondicionales, `4,020` jobs de Lake, `0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`) · **Serie:** Geometría Dipolar · **DOI:** [`10.5281/zenodo.24639811`](https://doi.org/10.5281/zenodo.24639811)
+**Verificación Formal:** Lean 4 v4.36.0 + Mathlib4 (`12` módulos incondicionales, `0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`) · **Serie:** Geometría Dipolar · **DOI:** [`10.5281/zenodo.24639811`](https://doi.org/10.5281/zenodo.24639811)
 
 ---
 
 ## Resumen
 
-Desarrollamos un marco algebraico y de teoría de momentos autocontenido para pares dipolares hiperbólicos en cono de luz $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ y sus jerarquías de Hankel–Turán–Jensen de orden finito, verificado incondicionalmente en **11 módulos de Lean 4 + Mathlib4 (`4,020` jobs, `0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`)**. Extendiendo la compactificación geométrica de [`riemann-dipolar-geometry`](https://doi.org/10.5281/zenodo.24556170), unificamos la conservación en cono de luz ($`P \cdot F = 1`$), la adición relativista de Cayley–Poincaré y la rigidez ecuatorial del Toro de Clifford; demostramos la positividad exacta de Cauchy–Binet de grado 12 para espectros reales ($`\det H_3 \ge 0`$) frente al **Teorema de Enmascaramiento 2×2 y Amplificación 3×3**, probando que toda brecha espectral que enmascara un par fuera de línea en $`H_2 > 0`$ amplifica cuadráticamente su violación negativa en $`\det H_3 < 0`$; construimos un testigo explícito de energía negativa ($`v^T H_2 v = -8t_0^2\delta^2 < 0`$) y la ley de paridad $`(-1)^p`$; certificamos tres capas de precondicionamiento espectral del Polo Norte; y corroboramos empíricamente todos los invariantes sobre momentos reales de $`\xi(s)`$ calculados con el núcleo de Pólya–Jensen $`\Phi(u)`$.
+Desarrollamos un marco algebraico y de teoría de momentos autocontenido para pares dipolares hiperbólicos en cono de luz $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ y sus jerarquías de Hankel–Turán–Jensen, verificado incondicionalmente en **12 módulos de Lean 4 + Mathlib4 (`0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`)**. Extendiendo la compactificación geométrica de [`riemann-dipolar-geometry`](https://doi.org/10.5281/zenodo.24556170), unificamos la conservación en cono de luz ($`P \cdot F = 1`$), la adición relativista de Cayley–Poincaré y la rigidez ecuatorial del Toro de Clifford; demostramos la positividad de Cauchy–Binet ($`\det H_3 \ge 0`$) frente al **Teorema de Enmascaramiento 2×2 y Amplificación 3×3**; demostramos en el **Módulo 12 el Teorema de Inenmascarabilidad de Hankel para Espectro Real Arbitrario (`∀ N : ℕ`, `arbitrary_N_real_modes_hankel_unmaskable_exclusion`)**, probando que para **cualquier** número finito $`N \in \mathbb{N}`$ de átomos espectrales reales $`(w_r, \lambda_r)`$ y cualquier par conjugado fuera de línea $`(z, \bar{z})`$ ($`\mathrm{Im}\,z \ne 0`$), el polinomio nodal $`P_N(X)=\prod_{r=1}^N(X-\lambda_r)`$ produce determinante de Gram $`2\times 2`$ exactamente negativo $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ y un testigo polinomial explícito de grado $`\le N+1`$ con $`\langle Q, Q\rangle_\mu < 0`$; certificamos la ley de paridad $`(-1)^p`$ y tres capas de precondicionamiento del Polo Norte; y corroboramos los invariantes sobre momentos reales de $`\xi(s)`$.
 
 **Palabras clave:** Álgebra hiperbólica de cono de luz; unificación Cayley–Clifford; determinantes de Hankel; desigualdades de Turán–Jensen; problema de momentos de Hamburger; precondicionamiento espectral; verificación formal Lean 4.
 
@@ -17,7 +17,7 @@ Desarrollamos un marco algebraico y de teoría de momentos autocontenido para pa
 
 ## 1. Introducción: Álgebra Hiperbólica sin Ramas y Teoremas Principales
 
-Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) —motivado por eliminar bloqueos de ramas `if` en cómputo hiperbólico y de rotores sobre GPU/SIMD con exactitud algebraica del 100 %—, los desplazamientos simétricos $`\pm\delta`$ sobre un eje espectral definen modos conjugados $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ cuya asimetría hiperbólica $`u = \tanh(\delta t) \in (-1, 1)`$ enlaza la geometría diferencial con la teoría clásica de momentos. A lo largo de 11 módulos de Lean 4 demostramos tres pilares:
+Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) —motivado por eliminar bloqueos de ramas `if` en cómputo hiperbólico y de rotores sobre GPU/SIMD con exactitud algebraica del 100 %—, los desplazamientos simétricos $`\pm\delta`$ sobre un eje espectral definen modos conjugados $`(P, F) = (e^{-\delta t}, e^{+\delta t})`$ cuya asimetría hiperbólica $`u = \tanh(\delta t) \in (-1, 1)`$ enlaza la geometría diferencial con la teoría clásica de momentos. A lo largo de 12 módulos de Lean 4 demostramos cuatro pilares (incluyendo la inenmascarabilidad para espectro real arbitrario `∀ N : ℕ` en el Módulo 12):
 
 1. **Unificación Cono de Luz $`\leftrightarrow`$ Disco de Cayley–Poincaré $`\leftrightarrow`$ Toro de Clifford (`Módulos 1–3, 10`):**
    <br>$`\displaystyle E_{\text{Clifford}}(\delta, t) = \cosh^2(\delta t) + \sinh^2(\delta t) = \frac{F^2 + P^2}{2} = \frac{1 + u^2}{1 - u^2}, \qquad \tanh(a+b) = \frac{\tanh a + \tanh b}{1 + \tanh a \tanh b},`$
@@ -33,7 +33,7 @@ Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geom
 
 ---
 
-## 2. Arquitectura de Módulos (11 Módulos Lean 4, `0 sorry`)
+## 2. Arquitectura de Módulos (12 Módulos Lean 4, `0 sorry`)
 
 | # | Ley Algebraica / Espectral Formalizada en Lean 4 | Mód. |
 | :-: | :--- | :-: |
@@ -46,6 +46,7 @@ Dentro del programa [`dipolar-geometry`](https://github.com/airoman/dipolar-geom
 | 7–9 | Precondicionamiento del Polo Norte: Jacobi 2×2, Gershgorin 3×3 y Cholesky triangular exacto | 7–9 |
 | 10 | **Teorema de Enmascaramiento 2×2 vs. Amplificación 3×3** ($`H_2 > 0 \land \det H_3 < 0`$) y ley de adición hiperbólica de Cayley | 10 |
 | 11 | Teorema de síntesis (`past_future_hankel_synthesis`) y auditoría `#print axioms` | 11 |
+| 12 | **Inenmascarabilidad para Espectro Real Arbitrario (`∀ N : ℕ`)**: $`G_{00}G_{11}-G_{01}^2 = -4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$ y testigo $`\langle Q, Q\rangle_\mu < 0`$ | 12 |
 
 ---
 
@@ -59,9 +60,9 @@ El script puro en Python `scripts/verify_xi_turan_hankel_moments.py` evalúa el 
 
 ## 4. Conexión con la Serie Dipolar y Alcance Formal
 
-La asimetría hiperbólica de Cayley–Poincaré $`u = \tanh(\delta t) \in (-1, 1)`$ constituye la contraparte hiperbólica exacta de la matriz $`S`$ unitaria de Cayley–Möbius $`S_\varepsilon(x) = \frac{x-i\varepsilon}{x+i\varepsilon}`$ y la positividad de Herglotz–Sokhotski–Plemelj formalizadas en [`dipolar-singularity-resolution`](https://github.com/airoman/dipolar-singularity-resolution) (`16` módulos), mientras nuestro Teorema de Enmascaramiento `2×2` vs. Amplificación `3×3` de Hankel extiende directamente la integral de momentos de Pólya–Jensen $`\xi(s) = 2\int_0^\infty \Phi(u)\cosh((s-1/2)u)\,du`$ (Jensen 1913, Pólya 1927, Csordas–Norfolk–Varga 1986) verificada en el `Módulo #6` (`PastFutureXiKernel.lean`) de [`riemann-dipolar-geometry`](https://github.com/airoman/riemann-dipolar-geometry) (`42` módulos, DOI `10.5281/zenodo.24556170`), junto con [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) (`9` módulos) y [`double-slit-phase-geometry`](https://github.com/airoman/double-slit-phase-geometry) (`9` módulos).
+La asimetría hiperbólica de Cayley–Poincaré $`u = \tanh(\delta t) \in (-1, 1)`$ constituye la contraparte hiperbólica exacta de la matriz $`S`$ unitaria de Cayley–Möbius $`S_\varepsilon(x) = \frac{x-i\varepsilon}{x+i\varepsilon}`$ y la positividad de Herglotz–Sokhotski–Plemelj formalizadas en [`dipolar-singularity-resolution`](https://github.com/airoman/dipolar-singularity-resolution) (`16` módulos), mientras nuestro Teorema de Enmascaramiento `2×2` vs. Amplificación `3×3` de Hankel extiende directamente la integral de momentos de Pólya–Jensen $`\xi(s) = 2\int_0^\infty \Phi(u)\cosh((s-1/2)u)\,du`$ (Jensen 1913, Pólya 1927, Csordas–Norfolk–Varga 1986) verificada en el `Módulo #6` (`PastFutureXiKernel.lean`) de [`riemann-dipolar-geometry`](https://github.com/airoman/riemann-dipolar-geometry) (`42` módulos, DOI `10.5281/zenodo.24556170`), junto con [`dipolar-geometry`](https://github.com/airoman/dipolar-geometry) (`10` módulos) y [`double-slit-phase-geometry`](https://github.com/airoman/double-slit-phase-geometry) (`9` módulos).
 
-> **Alcance Formal:** Los 11 módulos en Lean 4 demuestran incondicionalmente teoremas exactos de álgebra hiperbólica, espectros finitos y determinantes de momentos de Hankel/Turán (`0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`). Demostrar $`\det H_k(\xi) > 0`$ para todo $`k \to \infty`$ sobre la función $`\xi`$ de Riemann permanece como un problema analítico global abierto fuera del alcance de estos módulos de orden finito.
+> **Alcance Formal:** Los 12 módulos en Lean 4 demuestran incondicionalmente teoremas exactos de álgebra hiperbólica, espectros reales arbitrarios (`∀ N : ℕ`) y determinantes de momentos de Hankel/Turán (`0 sorry`, estrictamente `[propext, Classical.choice, Quot.sound]`). Demostrar $`\det H_k(\xi) > 0`$ para todo $`k \to \infty`$ sobre la función $`\xi`$ de Riemann permanece como un problema analítico global abierto fuera del alcance de estos módulos algebraicos.
 
 ---
 

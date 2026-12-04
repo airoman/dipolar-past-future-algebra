@@ -3,17 +3,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24639811.svg)](https://doi.org/10.5281/zenodo.24639811)
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%2B%20Mathlib4-blue.svg)](lean_project/)
-[![Modules Verified](https://img.shields.io/badge/Modules-11%20Verified%20(0%20sorry)-brightgreen.svg)](lean_project/PastFutureAlgebra.lean)
+[![Modules Verified](https://img.shields.io/badge/Modules-12%20Verified%20(0%20sorry)-brightgreen.svg)](lean_project/PastFutureAlgebra.lean)
 [![Axioms](https://img.shields.io/badge/Axioms-propext%20%7C%20Classical.choice%20%7C%20Quot.sound-informational.svg)](lean_project/PastFutureAlgebra.lean)
 [![License](https://img.shields.io/badge/License-Apache--2.0-lightgrey.svg)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--6194--1845-a6ce39.svg)](https://orcid.org/0009-0005-6194-1845)
 
-**Date:** November 28, 2026  
-**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`11` unconditional modules, `4,020` Lake jobs, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)  
+**Date:** December 4, 2026  
+**Formal Verification:** Lean 4 v4.36.0 + Mathlib4 (`12` unconditional modules, `0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`)  
 **Series:** Dipolar Geometry
 
 > [!NOTE]
-> **Formal Scope & Classical Moment Literature:** Building on the classical Pólya (1927), Csordas–Norfolk–Varga (1986), and Griffin–Ono–Rolen–Zagier (2019) Turán–Jensen–Hamburger moment criteria, all 11 Lean 4 modules (`4,020` Lake jobs) unconditionally verify finite-order polynomial identities: the Cayley–Clifford–Light-Cone unification, relativistic Cayley boost composition, degree-12 real-spectrum Hankel positivity, the **2×2 Masking vs. 3×3 Amplification Theorem**, explicit negative-energy test witness, parity sign law $`(-1)^p`$, and North-Pole spectral preconditioning (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Proving $`\det H_k(\xi) > 0`$ for all $`k \to \infty`$ on the Riemann $`\xi`$ function remains an open global analytic problem outside the scope of these finite-order algebraic modules.
+> **Formal Scope & Arbitrary-`N` Hankel Exclusion Theorem:** Building on the classical Pólya (1927), Csordas–Norfolk–Varga (1986), and Griffin–Ono–Rolen–Zagier (2019) Turán–Jensen–Hamburger moment criteria, all 12 Lean 4 modules unconditionally verify: the Cayley–Clifford–Light-Cone unification, relativistic Cayley boost composition, degree-12 real-spectrum Hankel positivity, the **2×2 Masking vs. 3×3 Amplification Theorem**, **Module 12's Arbitrary-`N` Real-Spectrum Hankel Unmaskability Theorem** (`arbitrary_N_real_modes_hankel_unmaskable_exclusion`: for **any** `N : ℕ` real spectral atoms `(w_r, λ_r)` and any off-line conjugate pair `(z, conj z)` with `Im z ≠ 0`, the `2×2` Hankel Gram matrix on `span{P_N, X P_N}` has exact negative determinant `-4 (Im z)² |P_N(z)|⁴ < 0`, constructing an explicit degree-`≤ N+1` polynomial `Q` with `⟨Q, Q⟩_μ < 0` so no finite cloud of `N` real on-line zeros can ever mask an off-line pair at order `N + 2`), parity sign law `(-1)^p`, and North-Pole spectral preconditioning (`0 sorry`, strictly `[propext, Classical.choice, Quot.sound]`). Proving `det H_k(ξ) > 0` for the completed infinite-rank Riemann `ξ` function remains an open global analytic problem outside these algebraic modules.
 
 ---
 
@@ -60,7 +60,7 @@ locking every equatorial state via $`P + F = 2 \iff u = 0 \iff \delta = 0`$ ($`t
 
 ---
 
-## 3. Formal Verification in Lean 4 (All 11 Modules, `0 sorry`) & Python $`\xi`$-Moment Verifier
+## 3. Formal Verification in Lean 4 (All 12 Modules, `0 sorry`) & Python $`\xi`$-Moment Verifier
 
 | Mod. | Algebraic / Spectral Law Verified in Lean 4 |
 | :-: | :--- |
@@ -73,13 +73,14 @@ locking every equatorial state via $`P + F = 2 \iff u = 0 \iff \delta = 0`$ ($`t
 | **7–9** | North-Pole spectral preconditioning: Jacobi 2×2, Gershgorin 3×3, exact lower-triangular Cholesky band |
 | **10** | **2×2 Masking vs. 3×3 Amplification Theorem** ($`H_2 > 0 \land \det H_3 < 0`$) & Cayley hyperbolic addition law |
 | **11** | Synthesis theorem (`past_future_hankel_synthesis`) + `#print axioms` audit |
+| **12** | **Arbitrary-`N` Real-Spectrum Hankel Unmaskability (`∀ N : ℕ`)**: nodal annihilator $`P_N(X)=\prod_{r=1}^N(X-\lambda_r)`$, exact $`2\times 2`$ Gram determinant $`-4(\mathrm{Im}\,z)^2\vert P_N(z)\vert^4 < 0`$, & explicit degree-$`\le N+1`$ negative-energy polynomial witness $`\langle Q, Q\rangle_\mu < 0`$ |
 
-- **Lean 4 Modules (`lean_project/PastFutureAlgebra/`):** `PastFuturePairExclusionAlgebra`, `PastFutureCompleteAlgebra`, `TuranJensenHankelBridge`, `HigherOrderPastFutureInvariants`, `OfflineHankelViolationLaw`, `GeneralParityHankelExclusion`, `NorthPolePreconditionerTheorems`, `NorthPoleGershgorinMargin`, `NorthPoleTriangularCholeskyBand`, `HankelMaskingVsAmplification`, `MasterPastFutureSynthesis`.
+- **Lean 4 Modules (`lean_project/PastFutureAlgebra/`):** `PastFuturePairExclusionAlgebra`, `PastFutureCompleteAlgebra`, `TuranJensenHankelBridge`, `HigherOrderPastFutureInvariants`, `OfflineHankelViolationLaw`, `GeneralParityHankelExclusion`, `NorthPolePreconditionerTheorems`, `NorthPoleGershgorinMargin`, `NorthPoleTriangularCholeskyBand`, `HankelMaskingVsAmplification`, `MasterPastFutureSynthesis`, `ArbitraryRealSpectrumHankelExclusion`.
 
 ### Reproducible Verification Commands
 
 ```bash
-# 1. Formally verify all 11 Lean 4 modules (0 sorry)
+# 1. Formally verify all 12 Lean 4 modules (0 sorry)
 cd lean_project
 lake exe cache get
 lake build
@@ -98,7 +99,7 @@ python3 scripts/generate_extended_visuals.py
 1. **Geometric & Pólya–Jensen Moment Carrier ([`riemann-dipolar-geometry`](https://github.com/airoman/riemann-dipolar-geometry), DOI [`10.5281/zenodo.24556170`](https://doi.org/10.5281/zenodo.24556170)):** Stereographic North-Pole compactification on $`S^3`$, Pólya–Jensen `Module #6` integral $`\xi(s) = 2\int_0^\infty \Phi(u)\cosh((s-1/2)u)\,du`$, and Clifford Torus $`\mathbb{T}^2`$ dynamics (42 Lean 4 modules).
 2. **Analytic & Scattering Engine ([`dipolar-singularity-resolution`](https://github.com/airoman/dipolar-singularity-resolution), DOI [`10.5281/zenodo.24639842`](https://doi.org/10.5281/zenodo.24639842)):** Unified resolution of classical singularities, algebraic no-go ($`0 \cdot \mathrm{inv}_0 \ne 1`$), Sokhotski–Plemelj / Feynman causal propagator, 2D Cauchy–Riemann harmonicity, Herglotz positivity, Cayley $`S`$-matrix unitarity ($`\vert S\vert^2 = 1`$), and certified branchless GPU primitives (16 Lean 4 modules).
 3. **Quantum Complementarity & Hilbert Operators ([`double-slit-phase-geometry`](https://github.com/airoman/double-slit-phase-geometry), DOI [`10.5281/zenodo.24639898`](https://doi.org/10.5281/zenodo.24639898)):** Complex Hilbert Born superposition, commuting ($`\le 2`$) vs. Tsirelson ($`\le 2\sqrt{2}`$) operator CHSH bounds, Pauli $`\mathbb{C}^2\otimes\mathbb{C}^2`$ Bell saturation, unconditional $`U(2)`$ marginal no-signaling, and $`\mathbb{T}^2 \subset S^3`$ interferometry (**9 Lean 4 modules**).
-4. **Spectral Moment Exclusion (`dipolar-past-future-algebra`, this repository):** Hyperbolic Light-Cone $`\leftrightarrow`$ Cayley–Poincaré $`\leftrightarrow`$ Clifford unification, 2×2 Masking vs. 3×3 Amplification Theorem, explicit negative-energy test witness, parity sign law $`(-1)^p`$, and empirical verification on real Riemann $`\xi(s)`$ moments (11 Lean 4 modules).
+4. **Spectral Moment Exclusion (`dipolar-past-future-algebra`, this repository):** Hyperbolic Light-Cone $`\leftrightarrow`$ Cayley–Poincaré $`\leftrightarrow`$ Clifford unification, 2×2 Masking vs. 3×3 Amplification Theorem, **Arbitrary-`N` Real-Spectrum Hankel Unmaskability (`∀ N : ℕ`, `G₀₀G₁₁ - G₀₁² = -4(Im z)²|P_N(z)|⁴ < 0`)**, parity sign law $`(-1)^p`$, and empirical verification on real Riemann $`\xi(s)`$ moments (**12 Lean 4 modules**).
 
 ## Manuscripts & Metadata
 - **English Edition:** [`PDF`](papers/DIPOLAR_PAST_FUTURE_ALGEBRA.pdf) · [`Markdown`](papers/DIPOLAR_PAST_FUTURE_ALGEBRA.md) · [`LaTeX (.tex)`](papers/DIPOLAR_PAST_FUTURE_ALGEBRA.tex)
