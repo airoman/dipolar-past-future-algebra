@@ -7,10 +7,15 @@ authors:
     given-names: "Mariano Martín"
     orcid: "https://orcid.org/0009-0005-6194-1845"
     affiliation: "Universidad Autónoma Metropolitana (UAM Azcapotzalco), Mexico"
-version: "1.0.0"
-date-released: "2026-11-28"
+version: "1.1.0"
+date-released: "2026-12-04"
 license: "Apache-2.0"
 repository-code: "https://github.com/airoman/dipolar-past-future-algebra"
+abstract: >-
+  A 12-module unconditional Lean 4 + Mathlib4 formalization (6,400 Lake jobs, 0 sorry)
+  certifying hyperbolic light-cone, Cayley-Poincare, and Clifford Torus unification,
+  degree-12 real-spectrum Hankel positivity, the 2x2 Masking vs. 3x3 Amplification Theorem,
+  and complete arbitrary-(N, M) multi-pair parity-defeating Hamburger Hankel exclusion.
 references:
   - type: software
     title: "Riemann Dipolar Geometry: Stereographic North-Pole Compactification on S³ and Clifford Torus Phase Dynamics"

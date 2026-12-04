@@ -1,7 +1,8 @@
 {
   "title": "Dipolar Past-Future Algebra: Hyperbolic Light-Cone Conservation, Masking-Amplification Hankel Exclusion, and Turan-Jensen Invariants — Machine-Verified in Lean 4",
+  "version": "1.1.0",
   "upload_type": "publication",
-  "description": "An 11-module unconditional Lean 4 + Mathlib4 formalization (0 sorry) certifying hyperbolic light-cone, Cayley-Poincare, and Clifford Torus unification, degree-12 real-spectrum Hankel positivity, the 2x2 Masking vs. 3x3 Amplification Theorem, parity sign laws, and North-Pole spectral preconditioning.",
+  "description": "A 12-module unconditional Lean 4 + Mathlib4 formalization (6,400 Lake jobs, 0 sorry) certifying hyperbolic light-cone, Cayley-Poincare, and Clifford Torus unification, degree-12 real-spectrum Hankel positivity, the 2x2 Masking vs. 3x3 Amplification Theorem, and complete arbitrary-(N, M) multi-pair parity-defeating Hamburger Hankel exclusion (G_00*G_11 - G_01^2 = -4*(Im z_0)^2*|alpha_0|^2*|R_{N,M}(z_0)|^4 < 0 for all N, M in N).",
   "creators": [
     {
       "name": "Ramírez Tamayo, Mariano Martín",
